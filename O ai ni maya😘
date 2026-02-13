@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine 💖</title>
+
+<style>
+body {
+    text-align: center;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 100px;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 28px;
+    color: white;
+    padding: 0 20px;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+#yes {
+    background: red;
+    color: white;
+}
+
+#no {
+    background: white;
+    color: red;
+    position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will You Be My Valentine? 💘</h1>
+
+<button id="yes" onclick="yesClick()">Yes ❤️</button>
+<button id="no" ontouchstart="moveButton()" onclick="moveButton()">No 😢</button>
+
+<script>
+function yesClick() {
+    document.body.innerHTML = "<h1>Yayyy 💖 You are mine forever 😍</h1>";
+}
+
+function moveButton() {
+    let btn = document.getElementById("no");
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 100);
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
